@@ -1,0 +1,2 @@
+Dealer Type ,Branch Code,Branch Name,Cost Type ,Cost Rate,Application start date,Applicable end date,Labor Price type
+FDP,000000000I,ŠâŽè‚Ó‚»‚¤,NALNET,2300,2026/3/1,2099/12/31,SC Price List
